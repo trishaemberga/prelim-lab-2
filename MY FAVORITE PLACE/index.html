@@ -1,0 +1,326 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rizal Park - My Favorite Place</title>
+
+    <style>
+        
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            background-color: #f5f5ed;
+            color: #333;
+        }
+
+        header {
+            background-color: #315c43;
+            color: white;
+            text-align: center;
+            padding: 25px;
+        }
+
+        header h1 {
+            margin-bottom: 5px;
+        }
+
+        header p {
+            font-style:italic;
+        }
+
+        nav {
+            background-color: #244532;
+            text-align: center;
+            padding: 12px;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 15px;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            color: #d8e9b8;
+        }
+
+        section {
+            padding: 30px;
+            margin: 20px auto;
+            max-width: 1000px;
+        }
+
+        h2 {
+            color: #315c43;
+            text-align: center;
+        }
+
+        .home {
+            text-align: center;
+        }
+
+        .home img {
+            width: 80%;
+            max-width: 750px;
+            height: 350px;
+            object-fit: cover;
+            border-radius: 8px;
+        }
+
+        .about {
+            background-color: white;
+            border-radius: 8px;
+        }
+
+        .about p {
+            line-height: 1.7;
+            text-align: justify;
+        }
+
+        .gallery-container {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 15px;
+        }
+
+        .gallery-container img {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+            border-radius: 6px;
+            transition: 0.3s;
+        }
+
+        .gallery-container img:hover {
+            transform: scale(1.04);
+        }
+
+        figure {
+            margin: 0;
+            background-color: white;
+            padding: 10px;
+            border-radius: 8px;
+            text-align: center;
+        }
+
+        figcaption {
+            margin-top: 8px;
+            font-size: 14px;
+        }
+
+        .contact {
+            background-color: white;
+            border-radius: 8px;
+        }
+
+        form {
+            max-width: 600px;
+            margin: auto;
+        }
+
+        input, textarea {
+            width: 100%;
+            padding: 10px;
+            margin: 8px 0 15px;
+            border: 1px solid #ccc;
+            border-radius: 5px;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        button {
+            background-color: #315c43;
+            color: white;
+            padding: 10px 20px;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background-color: #244532;
+        }
+
+        footer {
+            background-color: #315c43;
+            color: white;
+            text-align: center;
+            padding: 15px;
+        }
+
+        @media screen and (max-width: 600px) {
+            .gallery-container {
+                grid-template-columns: repeat(2, 1fr);
+            }
+
+            nav a {
+                display: inline-block;
+                margin: 7px;
+            }
+
+            .home img {
+                width: 100%;
+                height: 250px;
+            }
+
+            section {
+                padding: 20px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!--  Header  -->
+    <header>
+        <h1>Rizal Park</h1>
+        <p>A Place of History, Nature, and Memories</p>
+    </header>
+
+    <!--  Navigation Bar  -->
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#gallery">Gallery</a>
+        <a href="#contact">Contact</a>
+    </nav>
+
+    <main>
+
+        <!-- Home Section  -->
+        <section id="home" class="home">
+            <h2>Welcome to Rizal Park!</h2>
+
+            <p>
+                Discover one of the most famous historical places
+                in the Philippines. Rizal Park, also known as Luneta Park,
+                is a place where people can relax, enjoy nature,
+                and learn more about our country's history.
+            </p>
+
+            <img
+                src="https://upload.wikimedia.org/wikipedia/commons/c/cc/Rizal_Park_fountain_sunset_%28Manila%3B_12-31-2022%29.jpg"
+                alt="Rizal Park fountain during sunset">
+        </section>
+
+        <!--  About Section  -->
+        <section id="about" class="about">
+            <h2>About Rizal Park</h2>
+
+            <p>
+                Rizal Park is located in Ermita, Manila, Philippines.
+                It is also known as Luneta Park and is one of the
+                country's well-known historical landmarks. The park
+                has gardens, open spaces, monuments, and other
+                attractions that visitors can explore.
+            </p>
+
+            <p>
+                The park has an important history in the Philippines.
+                During the Spanish colonial period, it was used as
+                an execution site. Dr. Jose Rizal was executed there
+                on December 30, 1896. His monument now stands as
+                one of the park's most recognized landmarks.
+            </p>
+
+            <p>
+                I like Rizal Park because it combines nature and
+                history in one place. It is a nice place to walk,
+                relax, take pictures, and spend time with family
+                and friends. I also appreciate how it reminds us
+                of the sacrifices made by our national hero, Jose P. Rizal.
+            </p>
+        </section>
+
+        <!--  Gallery Section  -->
+        <section id="gallery">
+            <h2>Rizal Park Gallery</h2>
+
+            <div class="gallery-container">
+
+                <figure>
+                    <img src="images/rizal-monument.jpg" alt="Rizal Monument">
+                    <figcaption>Rizal Monument</figcaption>
+                </figure>
+
+                <figure>
+                    <img
+                        src="images/chinese-garden.jpg" alt="Chinese Garden">
+                    <figcaption>Landmarks of Luneta</figcaption>
+                </figure>
+
+                <figure>
+                    <img
+                        src="https://upload.wikimedia.org/wikipedia/commons/c/cc/Rizal_Park_fountain_sunset_%28Manila%3B_12-31-2022%29.jpg"
+                        alt="Central fountain at sunset">
+                    <figcaption>Central Fountain</figcaption>
+                </figure>
+
+                <figure>
+                    <img
+                        src="https://static.wixstatic.com/media/f22ddd_db431f5ff886469a9ff2126ef9c2a6e6~mv2.jpg/v1/fill/w_980%2Ch_551%2Cal_c%2Cq_85%2Cusm_0.66_1.00_0.01%2Cenc_auto/f22ddd_db431f5ff886469a9ff2126ef9c2a6e6~mv2.jpg"
+                        alt="Rizal Park lagoon">
+                    <figcaption>Park Lagoon</figcaption>
+                </figure>
+
+                <figure>
+                    <img
+                        src="https://a.travel-assets.com/findyours-php/viewfinder/images/res70/48000/48485-Rizal-Park.jpg"
+                        alt="Colorful dancing fountain at night">
+                    <figcaption>Musical Dancing Fountain</figcaption>
+                </figure>
+
+                <figure>
+                    <img
+                        src="https://www.eeas.europa.eu/sites/default/files/styles/full_content_width/public/media/2024/PH_EU%20lighting%20ceremony%20May2024_Fountain.jpeg?itok=WHf24CQc"
+                        alt="Illuminated fountain at Rizal Park">
+                    <figcaption>Fountain at Night</figcaption>
+                </figure>
+
+            </div>
+        </section>
+
+        <!--  Contact Section  -->
+        <section id="contact" class="contact">
+            <h2>Contact Us</h2>
+
+            <p style="text-align: center;">
+                Feel free to send a message.
+            </p>
+
+            <form action="#" method="post">
+
+                <label for="name">Name:</label>
+                <input type="text" id="name" name="name"
+                    placeholder="Enter your name" required>
+
+                <label for="email">Email:</label>
+                <input type="email" id="email" name="email"
+                    placeholder="Enter your email" required>
+
+                <label for="message">Message:</label>
+                <textarea id="message" name="message" rows="5"
+                    placeholder="Write your message here..."
+                    required></textarea>
+
+                <button type="submit">Submit</button>
+                <button type="reset">Reset</button>
+
+            </form>
+        </section>
+
+    </main>
+
+    <!--  Footer  -->
+    <footer>
+        <p>EMBERGA, TRISHA NICOLE S.</p>
+        <p>CCS114 - Web Technologies (1CS-A)</p>
+        <p>&copy; 2026 Rizal Park - Luneta. All Rights Reserved.</p>
+    </footer>
+
+</body>
+</html>
